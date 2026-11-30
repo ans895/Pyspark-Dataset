@@ -1,0 +1,26 @@
+order_id,customer_name,city,state,category,payment_mode,order_status,quantity,unit_price,discount_pct,rating,order_date
+ORD1001,Aarav Sharma,Delhi,Delhi,Electronics,UPI,Delivered,1,52000,10,4.5,2026-10-01
+ORD1002,Priya Verma,Mumbai,Maharashtra,Fashion,Credit Card,Delivered,3,1800,15,4.2,2026-10-02
+ORD1003,Rohan Gupta,Bengaluru,Karnataka,Electronics,UPI,Cancelled,2,14500,5,,2026-10-03
+ORD1004,Sneha Iyer,Pune,Maharashtra,Home,Debit Card,Delivered,1,8900,0,4.8,2026-10-04
+ORD1005,Vikram Singh,Jaipur,Rajasthan,Fashion,COD,Returned,4,1200,20,2.1,2026-10-05
+ORD1006,Ananya Nair,Kochi,Kerala,Beauty,UPI,Delivered,2,950,10,4.9,2026-10-06
+ORD1007,Kabir Mehta,Delhi,Delhi,Electronics,Credit Card,Delivered,1,78000,12,4.7,2026-10-07
+ORD1008,Neha Joshi,Lucknow,Uttar Pradesh,Grocery,UPI,Delivered,6,450,0,4.0,2026-10-08
+ORD1009,Arjun Reddy,Hyderabad,Telangana,Electronics,NetBanking,Pending,1,31000,,,2026-10-09
+ORD1010,Meera Kulkarni,Mumbai,Maharashtra,Beauty,UPI,Delivered,3,1500,5,4.6,2026-10-10
+ORD1011,Siddharth Rao,Bengaluru,Karnataka,Home,Credit Card,Returned,2,6500,10,2.5,2026-10-11
+ORD1012,Pooja Bansal,Chandigarh,Punjab,Fashion,COD,Cancelled,1,2400,0,,2026-10-12
+ORD1013,Aditya Tiwari,Noida,Uttar Pradesh,Electronics,UPI,Delivered,2,22000,8,4.3,2026-10-13
+ORD1014,Kavya Menon,Chennai,Tamil Nadu,Books,Debit Card,Delivered,5,600,10,4.9,2026-10-14
+ORD1015,Rahul Chauhan,Indore,Madhya Pradesh,Grocery,COD,Delivered,8,320,,3.8,2026-10-15
+ORD1016,Divya Kapoor,Delhi,Delhi,Fashion,Credit Card,Delivered,2,4200,25,4.4,2026-10-16
+ORD1017,Manish Yadav,Gurugram,Haryana,Electronics,UPI,Delivered,1,19500,5,4.1,2026-10-17
+ORD1018,Ritu Agarwal,Kolkata,West Bengal,Home,NetBanking,Pending,3,3800,10,,2026-10-18
+ORD1019,Nikhil Saxena,Pune,Maharashtra,Books,UPI,Delivered,4,750,0,4.7,2026-10-19
+ORD1020,Shreya Ghosh,Kolkata,West Bengal,Beauty,Credit Card,Delivered,2,2100,15,4.5,2026-10-20
+ORD1021,Deepak Mishra,Patna,Bihar,Electronics,COD,Returned,1,12999,0,1.9,2026-10-21
+ORD1022,Tanvi Deshmukh,Nagpur,Maharashtra,Fashion,UPI,Delivered,3,1650,10,4.3,2026-10-22
+ORD1023,Harsh Vardhan,Ahmedabad,Gujarat,Home,Debit Card,Delivered,2,5400,5,4.0,2026-10-23
+ORD1024,Ishita Roy,Bengaluru,Karnataka,Beauty,UPI,Delivered,1,3200,20,4.8,2026-10-24
+ORD1025,Karan Malhotra,Delhi,Delhi,Electronics,Credit Card,Delivered,2,45000,15,4.9,2026-10-25
